@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadTasks()">
+
+<div class="container">
+
+    <h1>Tasks</h1>
+
+    <input type="text"
+           id="search"
+           placeholder="Search task"
+           onkeyup="searchTasks()">
+
+    <br><br>
+
+    <a href="add-tasks.html">
+        <button>Add Task</button>
+    </a>
+
+    <br><br>
+
+    <table>
+        <thead>
+        <tr>
+            <th>Title</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th>User</th>
+            <th>Actions</th>
+        </tr>
+        </thead>
+
+        <tbody id="taskTableBody"></tbody>
+
+    </table>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

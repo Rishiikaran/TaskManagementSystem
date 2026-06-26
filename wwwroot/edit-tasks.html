@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="loadTaskForEdit()">
+
+<div class="container">
+
+    <h1>Edit Task</h1>
+
+    <form onsubmit="updateTask(event)">
+
+        <input type="text"
+               id="title"
+               placeholder="Title"
+               required>
+
+        <textarea id="description"
+                  placeholder="Description"></textarea>
+
+        <select id="status">
+            <option>Todo</option>
+            <option>In Progress</option>
+            <option>Done</option>
+        </select>
+
+        <select id="userId"></select>
+
+        <button type="submit">Update Task</button>
+
+    </form>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

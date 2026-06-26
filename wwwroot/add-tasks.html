@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="populateUserDropdown()">
+
+<div class="container">
+
+<h1>Add Task</h1>
+
+<form onsubmit="addTask(event)">
+
+    <input type="text"
+           id="title"
+           placeholder="Title"
+           required>
+
+    <textarea id="description"
+              placeholder="Description"></textarea>
+
+    <select id="status">
+        <option>Todo</option>
+        <option>In Progress</option>
+        <option>Done</option>
+    </select>
+
+    <select id="userId"></select>
+
+    <button type="submit">Save</button>
+
+</form>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
